@@ -1,0 +1,12 @@
+{
+ "Adding pre-treatment to S1 (XGB)": 7.250086019094937e-05,
+ "Adding surgery to S2 (XGB)": 0.09510492457218689,
+ "Adding Response to S3 (XGB)": 0.024160147783941488,
+ "Full vs Response alone (LogReg)": 0.6006862494162535,
+ "Full vs Response alone (RF)": 1.0,
+ "Full vs Response alone (XGB)": 1.0,
+ "XGB vs LogReg, full": 1.0,
+ "RF vs LogReg, full": 1.0,
+ "RF vs LogReg, post-surgical": 0.3743427707232525,
+ "XGB vs LogReg, pre-treatment": 1.0
+}

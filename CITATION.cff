@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Predictor timing in thyroid cancer recurrence models: reproducibility package"
+authors:
+  - family-names: "Kydykbekova"
+    given-names: "Aidai"
+    orcid: "https://orcid.org/[ORCID]"
+    affiliation: "[AlaToo International University, Kyrgyzstan]"
+version: "1.0.0"
+date-released: "19.12.2026"
+license: MIT
+doi: "[ZENODO DOI]"
